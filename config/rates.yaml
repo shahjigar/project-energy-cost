@@ -1,0 +1,10 @@
+# Example rates
+# electricity_rate: currency per kWh
+# heating_rate: currency per unit (see heating_rate_unit)
+# heating_rate_unit: 'kwh' or 'therm'
+# fixed_daily_charge: optional fixed charge per day
+
+electricity_rate: 0.20
+heating_rate: 1.00
+heating_rate_unit: "therm"
+fixed_daily_charge: 0.0

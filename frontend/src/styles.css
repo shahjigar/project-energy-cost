@@ -1,0 +1,87 @@
+/* Light theme (default) */
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  padding: 24px;
+  background: #ffffff;
+  color: #333333;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container { max-width: 900px; margin: auto; position: relative; }
+.controls { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.error { color: red; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #f4f4f4; }
+
+.total-cost {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 16px 0;
+  padding: 12px;
+  background: #e8f5e9;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 100;
+}
+
+.bulb {
+  font-size: 2.5rem;
+  display: block;
+  transition: filter 0.3s, transform 0.2s;
+}
+
+.bulb-off {
+  filter: grayscale(100%) brightness(0.7);
+}
+
+.bulb-on {
+  filter: drop-shadow(0 0 12px #ffd54f) drop-shadow(0 0 24px #ffeb3b);
+}
+
+.theme-toggle:hover .bulb {
+  transform: scale(1.1);
+}
+
+/* Dark theme */
+body.dark-theme {
+  background: #1a1a2e;
+  color: #e0e0e0;
+}
+
+body.dark-theme th {
+  background: #2d2d44;
+  border-color: #444;
+}
+
+body.dark-theme td {
+  border-color: #444;
+}
+
+body.dark-theme .total-cost {
+  background: #2e4a3e;
+}
+
+body.dark-theme input,
+body.dark-theme button {
+  background: #2d2d44;
+  color: #e0e0e0;
+  border: 1px solid #555;
+}
+
+body.dark-theme .theme-toggle {
+  background: none;
+  border: none;
+}

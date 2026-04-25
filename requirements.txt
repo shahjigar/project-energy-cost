@@ -1,0 +1,13 @@
+meteostat
+pandas
+numpy
+scikit-learn
+joblib
+pyyaml
+jupyter
+matplotlib
+pytest
+fastapi
+uvicorn[standard]
+requests
+python-multipart
